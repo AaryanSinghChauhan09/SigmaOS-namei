@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-namei
+# STATUS — SigmaOS-namei
 
 - **Status**: Implemented (Beta)
 - **Upstream**: util-linux 2.41.3 `sys-utils/namei.c` port

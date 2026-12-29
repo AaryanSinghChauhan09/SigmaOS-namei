@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-namei
+# SigmaOS-namei
 
 Follow a pathname until a terminal point is found — a faithful Rust port of
 util-linux 2.41.3 `namei(1)`.
