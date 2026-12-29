@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-namei/target/debug/sigmaos-namei: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-namei/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-namei/src/main.rs
