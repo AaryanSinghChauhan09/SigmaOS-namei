@@ -1,4 +1,4 @@
-# AGENTS.md — namei
+# AGENTS.md — SigmaOS-namei
 
 ## Build & Test
 
