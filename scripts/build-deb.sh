@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: namei — follow a pathname until a terminal point is found (util-linux port)
- SigmaOS component: namei — follow a pathname until a terminal point is found (util-linux port)
+ SigmaOS component: SigmaOS component: namei — follow a pathname until a terminal point is found (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
