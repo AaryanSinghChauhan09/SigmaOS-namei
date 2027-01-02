@@ -1,6 +1,7 @@
 ## SigmaOS-namei
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-namei — Development Plan
 - [namei_Wiki](namei_Wiki.md) — SigmaOS-namei Component Wiki
 
 ## Fleet
