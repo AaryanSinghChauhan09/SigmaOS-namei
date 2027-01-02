@@ -1,0 +1,1 @@
+**SigmaOS-namei** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-namei) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-namei/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
